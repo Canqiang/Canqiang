@@ -1,0 +1,54 @@
+name: Commit Orbit
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '27 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: commit-orbit
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Test calendar parsing and check the game
+        run: |
+          python3 -m unittest discover -s scripts -v
+          node --check site/game.js
+      - name: Build the game and the README preview from the same public calendar
+        run: |
+          for delay in 0 5 20; do
+            sleep "$delay"
+            python3 scripts/calendar_data.py site/calendar.json && break
+          done
+          test -s site/calendar.json
+          node scripts/shooter.mjs site/calendar.json site
+          python3 -c "from xml.etree import ElementTree as ET; ET.parse('site/orbit.svg'); ET.parse('site/orbit-still.svg')"
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

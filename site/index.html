@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#030a10">
+  <meta name="description" content="Fly through Xander Xu’s GitHub contribution calendar. Clear every active day before time runs out.">
+  <title>Commit Orbit · Xander Xu</title>
+  <link rel="icon" href="./mark.svg">
+  <link rel="stylesheet" href="./game.css">
+  <script defer src="./game.js"></script>
+</head>
+<body>
+  <canvas aria-label="Contribution field. Move left or right to aim. The ship fires automatically." id="sky"></canvas>
+  <header>
+    <a href="https://github.com/Canqiang" aria-label="Back to Xander Xu on GitHub">
+      <img src="./mark.svg" alt="" width="26" height="26">
+      <span>Xander Xu</span>
+      <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 12 12 2M3 2h9v9" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+    </a>
+    <div class="stat">Score<b id="score">000000</b></div>
+    <div class="stat">Combo<b id="combo">×1</b></div>
+    <div class="stat">Days left<b id="days">—</b></div>
+    <div class="stat">Time<b id="timer">01:30</b></div>
+    <button id="pause" aria-label="Pause" title="Pause (P)" disabled><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3 1h3v14H3zm7 0h3v14h-3z"/></svg></button>
+  </header>
+  <main>
+    <div aria-live="polite">
+      <h1>Commit Orbit</h1>
+      <p id="message">Loading contribution calendar…</p>
+    </div>
+    <button id="action" disabled>Launch</button>
+  </main>
+  <footer>
+    <span id="sector">GitHub contributions</span>
+    <span class="desktop"><kbd>←</kbd> <kbd>→</kbd> or drag to steer &nbsp;·&nbsp; Auto-fire</span>
+    <span class="touch">Drag to steer · Auto-fire</span>
+    <span id="best">Best 000000</span>
+  </footer>
+  <noscript>Enable JavaScript to play Commit Orbit.</noscript>
+</body>
+</html>

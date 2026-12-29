@@ -16,7 +16,7 @@ function svg(name, w, h, title, body) {
 
 // Sample two opposite strands around a vertical axis. Quantize only after
 // projection, sorting the near strand last where the strands cross.
-const frames = 24;
+const frames = 48;
 function helixFrame(frame) {
   const shades = ['#196d32','#22863e','#58cf69','#7ee787'];
   const pixels = shades.map(() => []);
@@ -62,15 +62,18 @@ function consoleArt(small, still) {
     '<tspan font-weight="700" fill="'+green+'">canqiang@github</tspan><tspan fill="'+pale+'">:~$ </tspan>'+cmd);
   const swatches=['#ff7b72','#ffa657','#e3b341','#3fb950','#56d4dd','#79c0ff','#d2a8ff','#c9d1d9'];
   const cycle=4.8;
-  const strands=still?helixFrame(6):repeat(frames,i=>'<g class="step" style="animation-delay:'+
-    ((i-frames)*cycle/frames).toFixed(2)+'s">'+helixFrame(i)+'</g>\n');
+  // Advance one cropped layer, keeping all pixel coordinates integral.
+  const stride=304;
+  const strands=still ? helixFrame(frames/4) : `
+    <svg width="192" height="${stride}" overflow="hidden">
+      <g class="reel">${repeat(frames, i => group(0, i*stride, 1, helixFrame(i))+'\n')}</g>
+    </svg>`;
   svg('console'+(small?'-mobile':'')+(still?'-still':''),w,h,'Xander Xu · AI Systems Engineer · Xiamen, China',`
 <style>
-.step{opacity:0}.step:first-child{opacity:1}
 @media(prefers-reduced-motion:no-preference){
- .step{animation:helix ${cycle}s step-end infinite}
+ .reel{animation:helix ${cycle}s steps(${frames},end) infinite}
  .cursor{animation:blink 1.15s step-end infinite}
- @keyframes helix{0%{opacity:1}${100/frames}%{opacity:0}}
+ @keyframes helix{to{transform:translateY(-${frames*stride}px)}}
  @keyframes blink{50%{opacity:0}}
 }
 </style>

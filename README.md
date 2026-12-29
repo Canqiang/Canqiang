@@ -31,16 +31,13 @@
 </p>
 
 <p>
-  <a href="https://canqiang.github.io/Canqiang/" title="Play Commit Orbit">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="https://canqiang.github.io/Canqiang/orbit-still.webp">
-      <img src="https://canqiang.github.io/Canqiang/orbit.webp" width="100%" alt="Play Commit Orbit · Pilot a ship through my GitHub contribution calendar.">
-    </picture>
-  </a>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://canqiang.github.io/Canqiang/orbit-still.webp">
+    <img src="https://canqiang.github.io/Canqiang/orbit.webp" width="100%" alt="A pixel ship clears my GitHub contribution calendar, one day at a time.">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://canqiang.github.io/Canqiang/"><strong>▶ Play</strong></a> ·
   <a href="https://canqiang.github.io/">Portfolio</a> ·
   <a href="https://canqiang.github.io/minimax-m4-hands-on/">M4 demos</a> ·
   <a href="https://www.kaggle.com/canqiang">Kaggle</a> ·

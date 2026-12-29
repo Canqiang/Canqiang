@@ -4,7 +4,7 @@
       <source media="(max-width: 720px) and (prefers-reduced-motion: reduce)" srcset="./assets/console-mobile-still.svg">
       <source media="(prefers-reduced-motion: reduce)" srcset="./assets/console-still.svg">
       <source media="(max-width: 720px)" srcset="./assets/console-mobile.svg">
-      <img src="./assets/console.svg" width="100%" alt="Xander Xu · AI Systems Engineer at ChanceTop · Agent Infrastructure · Kaggle Notebooks Master · Xiamen, China · Portfolio">
+      <img src="./assets/console.svg" width="100%" alt="Xander Xu · AI Systems Engineer at ChanceTop · Agent Infrastructure · Kaggle Notebooks Master · Xiamen, China · Python, Java, Frontend · Vibe coding — I bring the vibes. AI brings the genius. · Portfolio">
     </picture>
   </a>
 </p>

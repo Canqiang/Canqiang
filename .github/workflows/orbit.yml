@@ -18,11 +18,17 @@ jobs:
   build:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - name: Install the animation renderer
+        run: |
+          python -m pip install --only-binary=:all: gh-space-shooter==2.0.5 pillow==13.0.0
       - name: Test calendar parsing and check the game
         run: |
           python3 -m unittest discover -s scripts -v
@@ -34,6 +40,7 @@ jobs:
             python3 scripts/calendar_data.py site/calendar.json && break
           done
           test -s site/calendar.json
+          python scripts/shooter.py site
           node scripts/shooter.mjs site/calendar.json site
           python3 -c "from xml.etree import ElementTree as ET; ET.parse('site/orbit.svg'); ET.parse('site/orbit-still.svg')"
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1

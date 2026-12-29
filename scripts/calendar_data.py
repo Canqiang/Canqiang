@@ -17,6 +17,7 @@ class Calendar(HTMLParser):
         super().__init__()
         self.bounds = None
         self.days = {}
+        self.levels = {}
         self.labels = {}
         self.table_closed = False
         self.capture = None
@@ -32,6 +33,7 @@ class Calendar(HTMLParser):
             if key in self.days:
                 raise ValueError("Duplicate calendar cell")
             self.days[key] = date.fromisoformat(attrs["data-date"])
+            self.levels[key] = int(attrs["data-level"])
         if tag == "h2" and attrs.get("id") == "js-contribution-activity-description":
             self.capture = "heading"
         elif tag == "tool-tip" and "for" in attrs:
@@ -63,7 +65,7 @@ class Calendar(HTMLParser):
         if start.weekday() != 6 or not 365 <= length <= 372 or len(self.days) != length:
             raise ValueError("Incomplete annual calendar")
 
-        counts = []
+        counts, levels = [], []
         for key, day in sorted(self.days.items(), key=lambda item: item[1]):
             if (day - start).days != len(counts):
                 raise ValueError(f"Unexpected calendar date {day}")
@@ -71,9 +73,13 @@ class Calendar(HTMLParser):
             if not label:
                 raise ValueError(f"Missing or invalid contribution count for {day}")
             counts.append(0 if label[1] == "No" else int(label[1].replace(",", "")))
+            level = self.levels[key]
+            if not 0 <= level <= 4 or bool(level) != bool(counts[-1]):
+                raise ValueError(f"Unexpected intensity for {day}")
+            levels.append(level)
         if sum(counts) != total:
             raise ValueError("Daily counts disagree with GitHub's annual total")
-        return dict(start=start.isoformat(), end=end.isoformat(), total=total, counts=counts)
+        return dict(start=start.isoformat(), end=end.isoformat(), total=total, counts=counts, levels=levels)
 
 
 def fetch():

@@ -11,7 +11,7 @@ def sample():
     start = date(2025, 12, 28)
     days = range(367)
     cells = "".join(
-        f'<td id="day{i}" data-date="{start + timedelta(days=i)}"></td>'
+        f'<td id="day{i}" data-level="{4 if i==366 else int(i==1)}" data-date="{start + timedelta(days=i)}"></td>'
         for i in sorted(days, key=lambda n: n % 7)
     )
     counts = {1: "1 contribution", 366: "1,200 contributions"}
@@ -35,6 +35,7 @@ class CalendarTests(unittest.TestCase):
             write_calendar(output)
         self.assertEqual(json.loads(output.write_text.call_args.args[0]), {
             "start": "2025-12-28", "end": "2026-12-29", "total": 1201,
+            "levels": [0, 1] + [0] * 364 + [4],
             "counts": [0, 1] + [0] * 364 + [1200],
         })
 
@@ -48,6 +49,8 @@ class CalendarTests(unittest.TestCase):
             "duplicate date": html.replace("2026-03-12", "2026-03-11"),
             "missing zero": html.replace('for="day0"', 'for="unused"'),
             "invalid count": html.replace("No contributions", "Unavailable", 1),
+            "wrong level": html.replace('data-level="4"', 'data-level="0"'),
+            "invalid level": html.replace('data-level="1"', 'data-level="5"'),
             "wrong total": html.replace("1,201", "1,202"),
         }.items():
             with self.subTest(case=case), patch("calendar_data.fetch", return_value=page):

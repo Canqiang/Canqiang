@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 441" width="540" height="441" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 495" width="540" height="495" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" role="img">
 <title>Xander Xu · AI Systems Engineer · Xiamen, China</title>
 
 <style>
@@ -46,12 +46,14 @@
 <text x="179" y="167.12" font-size="19" fill="#d4dce6" font-weight="500"><tspan font-weight="700" fill="#3ad65d">Role:</tspan> AI Systems Engineer</text>
 <text x="179" y="193.12" font-size="19" fill="#d4dce6" font-weight="500"><tspan font-weight="700" fill="#3ad65d">Focus:</tspan> Agent Infrastructure</text>
 <text x="179" y="219.12" font-size="19" fill="#d4dce6" font-weight="500"><tspan font-weight="700" fill="#3ad65d">Team:</tspan> ChanceTop</text>
-<text x="179" y="245.12" font-size="19" fill="#d4dce6" font-weight="500"><tspan font-weight="700" fill="#3ad65d">Stack:</tspan> Java, Python, JS</text>
+<text x="179" y="245.12" font-size="19" fill="#d4dce6" font-weight="500"><tspan font-weight="700" fill="#3ad65d">Stack:</tspan> Python, Java, Frontend</text>
 <text x="179" y="271.12" font-size="19" fill="#d4dce6" font-weight="500"><tspan font-weight="700" fill="#3ad65d">Kaggle:</tspan> Notebooks Master</text>
 <text x="179" y="297.12" font-size="19" fill="#d4dce6" font-weight="500"><tspan font-weight="700" fill="#3ad65d">Location:</tspan> Xiamen, China</text>
 <rect x="179" y="319" width="34" height="19" fill="#ff7b72"/><rect x="213" y="319" width="34" height="19" fill="#ffa657"/><rect x="247" y="319" width="34" height="19" fill="#e3b341"/><rect x="281" y="319" width="34" height="19" fill="#3fb950"/><rect x="315" y="319" width="34" height="19" fill="#56d4dd"/><rect x="349" y="319" width="34" height="19" fill="#79c0ff"/><rect x="383" y="319" width="34" height="19" fill="#d2a8ff"/><rect x="417" y="319" width="34" height="19" fill="#c9d1d9"/>
 <text x="19" y="372" font-size="19" fill="#d4dce6" font-weight="500"><tspan font-weight="700" fill="#3ad65d">canqiang@github</tspan><tspan fill="#98a4b2">:~$ </tspan>cat ~/.motto</text>
 <text x="19" y="399" font-size="19" fill="#d4dce6" font-weight="500">Talk is cheap. Show me the code.</text>
-<text x="19" y="426" font-size="19" fill="#d4dce6" font-weight="500"><tspan font-weight="700" fill="#3ad65d">canqiang@github</tspan><tspan fill="#98a4b2">:~$ </tspan>ls ~/projects</text>
-<rect class="cursor" fill="#3ad65d" x="391" y="411" width="10" height="17"/>
+<text x="19" y="426" font-size="19" fill="#d4dce6" font-weight="500"><tspan font-weight="700" fill="#3ad65d">canqiang@github</tspan><tspan fill="#98a4b2">:~$ </tspan>echo $VIBE_CODING</text>
+<text x="19" y="453" font-size="19" fill="#d4dce6" font-weight="500">I bring the vibes. AI brings the genius.</text>
+<text x="19" y="480" font-size="19" fill="#d4dce6" font-weight="500"><tspan font-weight="700" fill="#3ad65d">canqiang@github</tspan><tspan fill="#98a4b2">:~$ </tspan>ls ~/projects</text>
+<rect class="cursor" fill="#3ad65d" x="391" y="465" width="10" height="17"/>
 </svg>

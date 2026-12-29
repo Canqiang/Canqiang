@@ -43,7 +43,7 @@ function helixFrame(frame) {
 }
 
 function consoleArt(small, still) {
-  const w=small?540:1000, h=small?441:552;
+  const w=small?540:1000, h=small?495:614;
   const left=small?19:36, info=small?179:390;
   const font=small?19:21, step=small?26:33, top=small?99:126;
   const fields=[
@@ -51,7 +51,7 @@ function consoleArt(small, still) {
     ['Role','AI Systems Engineer'],
     ['Focus','Agent Infrastructure'],
     ['Team','ChanceTop'],
-    ['Stack',small?'Java, Python, JS':'Java, Python, JavaScript'],
+    ['Stack','Python, Java, Frontend'],
     ['Kaggle','Notebooks Master'],
     ['Location','Xiamen, China']
   ];
@@ -86,8 +86,10 @@ ${rows}
 ${swatches.map((color,i)=>'<rect x="'+(info+i*(small?34:46))+'" y="'+(small?319:400)+'" width="'+(small?34:46)+'" height="'+(small?19:25)+'" fill="'+color+'"/>').join('')}
 ${prompt(small?372:462,'cat ~/.motto')}
 ${text(left,small?399:493,white,'Talk is cheap. Show me the code.')}
-${prompt(small?426:525,'ls ~/projects')}
-<rect class="cursor" fill="${green}" x="${small?391:451}" y="${small?411:508}" width="${small?10:12}" height="${small?17:21}"/>`);
+${prompt(small?426:524,'echo $VIBE_CODING')}
+${text(left,small?453:555,white,'I bring the vibes. AI brings the genius.')}
+${prompt(small?480:587,'ls ~/projects')}
+<rect class="cursor" fill="${green}" x="${small?391:451}" y="${small?465:570}" width="${small?10:12}" height="${small?17:21}"/>`);
 }
 const projects = [
   {

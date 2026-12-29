@@ -9,7 +9,7 @@ const pauseButton = el('pause');
 const action = el('action');
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 const month = new Intl.DateTimeFormat('en-US', {month: 'short', timeZone: 'UTC'});
-const cyan = '#17edf0', gold = '#ffc45f';
+const green = '#7ee787', gold = '#ffc45f';
 const duration = 90;
 const clamp = (x, lo, hi) => Math.min(hi, Math.max(lo, x));
 const digits = n => String(n).padStart(6, '0');
@@ -185,7 +185,7 @@ function hit(cell) {
     labels.push({x, y, text: '+' + value, age: 0});
     for (let i = 0; i < 11; i++) {
       const a = Math.random() * Math.PI * 2, v = 45 + 155 * Math.random();
-      sparks.push({x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, age: 0, ink: i % 3 ? cyan : gold});
+      sparks.push({x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, age: 0, ink: i % 3 ? green : gold});
     }
   }
 }
@@ -293,9 +293,13 @@ function field() {
     }
     const l = cell.light;
     const gap = Math.max(.8, Math.min(dx, dy) * .14);
-    ctx.fillStyle = cell.live ? 'hsl(' + (188 - 14 * l) + ' 88% ' + (19 + 53 * l) + '%)' : '#0c2330';
+    ctx.fillStyle = cell.live ? 'hsl(' + (151 - 27 * l) + ' 65% ' + (16 + 58 * l) + '%)' : '#0c2330';
     ctx.beginPath();
-    ctx.roundRect(x + gap / 2, y + gap / 2, dx - gap, dy - gap, Math.min(2.7, gap * .8));
+    if (ctx.roundRect) {
+      ctx.roundRect(x + gap / 2, y + gap / 2, dx - gap, dy - gap, Math.min(2.7, gap * .8));
+    } else {
+      ctx.rect(x + gap / 2, y + gap / 2, dx - gap, dy - gap);
+    }
     ctx.fill();
     if (cell.live) line(x + gap, y + gap / 2 + .5, x + dx - gap, y + gap / 2 + .5, '#bfffff3b');
   }
@@ -376,7 +380,7 @@ function effects(dt) {
     glow(f.x, f.y, 26, '#ceffff');
     ctx.beginPath();
     ctx.arc(f.x, f.y, f.age * 120, 0, Math.PI * 2);
-    ctx.strokeStyle = cyan;
+    ctx.strokeStyle = green;
     ctx.lineWidth = 1.3;
     ctx.stroke();
   }

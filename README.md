@@ -1,20 +1,47 @@
 <p>
   <a href="https://canqiang.github.io/">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still.svg">
-      <img src="./assets/xander.svg" width="100%" alt="Xander Xu · AI Engineer · Portfolio">
+      <source media="(max-width: 720px) and (prefers-reduced-motion: reduce)" srcset="./assets/console-mobile-still.svg">
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/console-still.svg">
+      <source media="(max-width: 720px)" srcset="./assets/console-mobile.svg">
+      <img src="./assets/console.svg" width="100%" alt="Xander Xu · AI Systems Engineer at ChanceTop · Agent Infrastructure · Kaggle Notebooks Master · Xiamen, China · Portfolio">
     </picture>
   </a>
 </p>
 
-[<img src="./assets/runtime.svg" width="28" align="absmiddle" alt="">**Core AI**](https://github.com/chancetop-com/core-ai) &nbsp; I co-design the architecture and implement model routing, sandbox isolation, and cross-node recovery.
+<p>
+  <a href="https://github.com/chancetop-com/core-ai">
+    <picture>
+      <source media="(max-width: 720px)" srcset="./assets/work-core-mobile.svg">
+      <img src="./assets/work-core.svg" width="100%" alt="Core AI · I contribute to architecture discussions, co-design the agent runtime and implement mechanisms including model routing, sandbox isolation and cross-node recovery.">
+    </picture>
+  </a>
+  <a href="https://github.com/Canqiang/orbit-wars">
+    <picture>
+      <source media="(max-width: 720px)" srcset="./assets/work-wars-mobile.svg">
+      <img src="./assets/work-wars.svg" width="100%" alt="Orbit Wars · Kaggle silver · My self-play agent switches policies between two-player duels and four-player matches.">
+    </picture>
+  </a>
+  <a href="https://github.com/Canqiang/minimax-m4-hands-on">
+    <picture>
+      <source media="(max-width: 720px)" srcset="./assets/work-m4-mobile.svg">
+      <img src="./assets/work-m4.svg" width="100%" alt="MiniMax M4 · Seven coding tests, from planetary gears to tracing light around a black hole.">
+    </picture>
+  </a>
+</p>
 
-[<img src="./assets/orbit.svg" width="28" align="absmiddle" alt="">**Orbit Wars**](https://github.com/Canqiang/orbit-wars) &nbsp; Kaggle silver · A self-play agent that switches policies between two- and four-player matches.
-
-[<img src="./assets/cube.svg" width="28" align="absmiddle" alt="">**MiniMax M4**](https://github.com/Canqiang/minimax-m4-hands-on) &nbsp; Seven tests of code generation, from planetary gears to black hole ray tracing. [Interactive demos](https://canqiang.github.io/minimax-m4-hands-on/)
+<p>
+  <a href="https://canqiang.github.io/Canqiang/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://canqiang.github.io/Canqiang/orbit-still.svg">
+      <img src="https://canqiang.github.io/Canqiang/orbit.svg" width="100%" alt="Play Commit Orbit · Pilot a ship through my GitHub contribution calendar.">
+    </picture>
+  </a>
+</p>
 
 <p align="center">
   <a href="https://canqiang.github.io/">Portfolio</a> &nbsp; · &nbsp;
+  <a href="https://canqiang.github.io/minimax-m4-hands-on/">M4 demos</a> &nbsp; · &nbsp;
   <a href="https://www.kaggle.com/canqiang">Kaggle</a> &nbsp; · &nbsp;
   <a href="https://space.bilibili.com/255230761" title="Bilibili · 过拟合青年">过拟合青年</a>
 </p>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 148" width="1024" height="148" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" role="img">
+<title>Core AI · AGENT INFRASTRUCTURE</title>
+
+<rect width="1024" height="148" rx="14" fill="#0d1117"/>
+<g transform="translate(65 74) scale(1.05)"><g stroke="#3ad65d" stroke-width="2.1" fill="none" stroke-linejoin="round"><path d="M0-31 27-15V15L0 31-27 15V-15ZM-27-15 0 0 27-15M0 0V31M0-31V-16L14-8M0-16-14-8M-14 9V-8L0 0 14-8V9L0 17Z"/></g></g>
+<path stroke="#30363d" d="M119 23V125"/>
+<text x="142" y="33" font-size="16" fill="#3ad65d" letter-spacing="1.6">01 / AGENT INFRASTRUCTURE</text>
+<text x="142" y="69" font-size="31" fill="#d4dce6" font-family="Arial, Helvetica, sans-serif" font-weight="bold">Core AI</text>
+<text x="142" y="99" font-size="21" fill="#c4ced9" font-family="Arial, Helvetica, sans-serif">I co-design Core AI’s architecture and implement model routing,</text>
+<text x="142" y="126" font-size="21" fill="#c4ced9" font-family="Arial, Helvetica, sans-serif">sandbox isolation and cross-node recovery.</text>
+<g transform="translate(964 74) scale(1)"><g fill="none" stroke="#3ad65d"><circle r="24" stroke-opacity=".32"/><path stroke-width="2.4" d="M-8 8 8-8M-6-8H8V6"/></g></g>
+
+</svg>

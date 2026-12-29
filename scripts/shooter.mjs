@@ -60,7 +60,7 @@ flight.push([duration, x(mid)]);
 const num = n => String(+n.toFixed(4));
 const pct = t => num(100 * t / duration) + '%';
 const level = n => n < 4 ? 0 : n < 11 ? 1 : n < 26 ? 2 : n < 56 ? 3 : n < 90 ? 4 : 5;
-const colors = ['#125355', '#107970', '#0ba28c', '#12c4a4', '#26e7c0', '#8effdd'];
+const colors = ['#135433', '#16713b', '#229644', '#30bd54', '#52d96e', '#97fba2'];
 const palette = colors.map((color, i) => '.c' + i + '{fill:' + color + '}').join('');
 
 // Reuse one sprite and keyframe sequence per possible bolt distance.
@@ -97,7 +97,7 @@ const stars = Array.from({ length: 90 }, (_, i) => {
 
 const defs = `<defs>
 <clipPath id="clip"><rect width="1000" height="324" rx="14"/></clipPath>
-<radialGradient id="sky"><stop stop-color="#123b56" stop-opacity=".55"/><stop offset="1" stop-color="#080d25" stop-opacity="0"/></radialGradient>
+<radialGradient id="sky"><stop stop-color="#103c41" stop-opacity=".55"/><stop offset="1" stop-color="#080d25" stop-opacity="0"/></radialGradient>
 <radialGradient id="aura"><stop stop-color="#1beaff" stop-opacity=".45"/><stop offset="1" stop-color="#008aff" stop-opacity="0"/></radialGradient>
 <radialGradient id="flare"><stop stop-color="#fff8ae"/><stop offset=".32" stop-color="#ffb536" stop-opacity=".65"/><stop offset="1" stop-color="#ff7d05" stop-opacity="0"/></radialGradient>
 <linearGradient id="exhaust" x2="0" y2="1"><stop stop-color="#d6ffff"/><stop offset=".46" stop-color="#17edf0"/><stop offset="1" stop-color="#6d41ff" stop-opacity=".3"/></linearGradient>
@@ -130,19 +130,19 @@ const defs = `<defs>
 </g>
 </defs>`;
 
-const header = `<rect width="1000" height="324" fill="#030a10"/>
+const header = `<rect width="1000" height="324" fill="#0d1117"/>
 <ellipse cx="515" cy="260" rx="760" ry="260" fill="url(#sky)"/>
 <rect y="61" width="1000" height="263" fill="url(#grid)"/>
 <g fill="#a7e3ff" opacity=".56">${stars}</g>
 <path d="M24 60H976" stroke="#163446"/>
 <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">
-<g transform="translate(41 31) rotate(-29)"><circle r="10" fill="#17edf0"/><ellipse rx="20" ry="5" fill="none" stroke="#030a10" stroke-width="3"/><ellipse rx="20" ry="5" fill="none" stroke="#17edf0" stroke-width="1.8"/></g>
+<g transform="translate(41 31) rotate(-29)"><circle r="10" fill="#7ee787"/><ellipse rx="20" ry="5" fill="none" stroke="#0d1117" stroke-width="3"/><ellipse rx="20" ry="5" fill="none" stroke="#7ee787" stroke-width="1.8"/></g>
 <text x="74" y="40" font-size="26" letter-spacing="1" fill="#efffff">COMMIT ORBIT</text>
 <path d="M302 19V43" stroke="#28526a" stroke-width="2"/>
-<text x="327" y="39" font-size="23" fill="#4cf5da">${total.toLocaleString('en-US')} <tspan fill="#a6bfcc" font-size="20" font-weight="500">CONTRIBUTIONS</tspan></text>
-<rect x="848" y="11" width="128" height="40" rx="9" fill="#17edf0"/>
-<path d="M869 22V40L884 31Z" fill="#030a10"/>
-<text x="895" y="39" font-size="24" letter-spacing="1" fill="#030a10">PLAY</text>
+<text x="327" y="39" font-size="23" fill="#7ee787">${total.toLocaleString('en-US')} <tspan fill="#a6bfcc" font-size="20" font-weight="500">CONTRIBUTIONS</tspan></text>
+<rect x="848" y="11" width="128" height="40" rx="9" fill="#7ee787"/>
+<path d="M869 22V40L884 31Z" fill="#0d1117"/>
+<text x="895" y="39" font-size="24" letter-spacing="1" fill="#0d1117">PLAY</text>
 </g>`;
 
 function render(still) {

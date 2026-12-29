@@ -1,6 +1,6 @@
 :root {
   color-scheme: dark;
-  --aqua: #17edf0;
+  --green: #7ee787;
   --ice: #e3fdff;
   --muted: #91b4c6;
   --rule: #78d8fc2e;
@@ -51,7 +51,7 @@ a svg { color: var(--muted) }
   letter-spacing: .02em;
   margin-top: 4px;
 }
-#combo, #sector { color: var(--aqua) }
+#combo, #sector { color: var(--green) }
 #timer.low { color: #ffc76d }
 button {
   border: 1px solid #84e4fe66;
@@ -63,7 +63,7 @@ button {
 }
 button:disabled { opacity: .45; cursor: default }
 #pause { width: 42px; height: 42px }
-a:hover, #pause:enabled:hover { color: var(--aqua) }
+a:hover, #pause:enabled:hover { color: var(--green) }
 button:focus-visible, a:focus-visible { outline: 2px solid white; outline-offset: 4px }
 main {
   position: fixed;
@@ -91,10 +91,10 @@ p { text-wrap: balance; color: #bad7e6; margin: 13px auto 22px; line-height: 1.6
   min-width: 164px;
   height: 46px;
   padding: 0 26px;
-  background: var(--aqua);
+  background: var(--green);
   color: #001518;
   border: 0;
-  box-shadow: 0 0 28px #17edf030;
+  box-shadow: 0 0 28px #7ee78730;
   font-weight: bold;
   text-transform: uppercase;
   letter-spacing: .13em;

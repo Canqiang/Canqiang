@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 148" width="1024" height="148" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" role="img">
+<title>Orbit Wars · KAGGLE SILVER</title>
+
+<rect width="1024" height="148" rx="14" fill="#0d1117"/>
+<g transform="translate(65 74) scale(1.05)"><g stroke="#79c0ff" stroke-width="2.1" fill="none" stroke-linejoin="round"><circle r="22"/><ellipse rx="38" ry="11" transform="rotate(-32)"/><circle cx="25" cy="-22" r="3" fill="#79c0ff"/></g></g>
+<path stroke="#30363d" d="M119 23V125"/>
+<text x="142" y="33" font-size="16" fill="#79c0ff" letter-spacing="1.6">02 / KAGGLE SILVER</text>
+<text x="142" y="69" font-size="31" fill="#d4dce6" font-family="Arial, Helvetica, sans-serif" font-weight="bold">Orbit Wars</text>
+<text x="142" y="99" font-size="21" fill="#c4ced9" font-family="Arial, Helvetica, sans-serif">I trained a self-play agent that switches strategies between</text>
+<text x="142" y="126" font-size="21" fill="#c4ced9" font-family="Arial, Helvetica, sans-serif">two-player duels and four-player matches.</text>
+<g transform="translate(964 74) scale(1)"><g fill="none" stroke="#79c0ff"><circle r="24" stroke-opacity=".32"/><path stroke-width="2.4" d="M-8 8 8-8M-6-8H8V6"/></g></g>
+
+</svg>

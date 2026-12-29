@@ -41,8 +41,6 @@ jobs:
           done
           test -s site/calendar.json
           python scripts/shooter.py site
-          node scripts/shooter.mjs site/calendar.json site
-          python3 -c "from xml.etree import ElementTree as ET; ET.parse('site/orbit.svg'); ET.parse('site/orbit-still.svg')"
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: site

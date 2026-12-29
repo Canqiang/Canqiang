@@ -31,17 +31,20 @@
 </p>
 
 <p>
-  <a href="https://canqiang.github.io/Canqiang/">
+  <a href="https://canqiang.github.io/Canqiang/" title="Play Commit Orbit">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="https://canqiang.github.io/Canqiang/orbit-still.svg">
-      <img src="https://canqiang.github.io/Canqiang/orbit.svg" width="100%" alt="Play Commit Orbit · Pilot a ship through my GitHub contribution calendar.">
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://canqiang.github.io/Canqiang/orbit-still.webp">
+      <img src="https://canqiang.github.io/Canqiang/orbit.webp" width="100%" alt="Play Commit Orbit · Pilot a ship through my GitHub contribution calendar.">
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://canqiang.github.io/">Portfolio</a> &nbsp; · &nbsp;
-  <a href="https://canqiang.github.io/minimax-m4-hands-on/">M4 demos</a> &nbsp; · &nbsp;
-  <a href="https://www.kaggle.com/canqiang">Kaggle</a> &nbsp; · &nbsp;
+  <a href="https://canqiang.github.io/Canqiang/"><strong>▶ Play</strong></a> ·
+  <a href="https://canqiang.github.io/">Portfolio</a> ·
+  <a href="https://canqiang.github.io/minimax-m4-hands-on/">M4 demos</a> ·
+  <a href="https://www.kaggle.com/canqiang">Kaggle</a> ·
   <a href="https://space.bilibili.com/255230761" title="Bilibili · 过拟合青年">过拟合青年</a>
 </p>
+
+<!-- Animated calendar rendered with https://github.com/czl9707/gh-space-shooter (MIT). -->

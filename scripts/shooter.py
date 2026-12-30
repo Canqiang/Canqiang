@@ -1,7 +1,7 @@
-"""Render a README preview with https://github.com/czl9707/gh-space-shooter (MIT).
+"""Optionally render the former profile animation with https://github.com/czl9707/gh-space-shooter (MIT).
 
-Both this animation and the playable game use the same public calendar.
-Run with the versions in orbit.yml, e.g. python scripts/shooter.py site.
+For a local preview, install gh-space-shooter==2.0.5 and pillow==13.0.0,
+then run python scripts/shooter.py <folder> where <folder> contains calendar.json.
 """
 
 import json

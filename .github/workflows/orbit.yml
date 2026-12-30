@@ -26,21 +26,17 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.13'
-      - name: Install the animation renderer
-        run: |
-          python -m pip install --only-binary=:all: gh-space-shooter==2.0.5 pillow==13.0.0
       - name: Test calendar parsing and check the game
         run: |
           python3 -m unittest discover -s scripts -v
           node --check site/game.js
-      - name: Build the game and the README preview from the same public calendar
+      - name: Load the public calendar for the standalone game
         run: |
           for delay in 0 5 20; do
             sleep "$delay"
             python3 scripts/calendar_data.py site/calendar.json && break
           done
           test -s site/calendar.json
-          python scripts/shooter.py site
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: site

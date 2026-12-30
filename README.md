@@ -3,7 +3,7 @@
   <a href="https://space.bilibili.com/255230761"><picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/fit-still.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/fit-dark.svg">
-    <img src="./assets/fit-light.svg" width="411" align="top" alt="过拟合青年, Overfitting Youth: my Bilibili channel, over 28,000 followers. A curve that passes through every job since 2017, from bioinformatics to medical AI, LLMs and agents."></picture></a>
+    <img src="./assets/fit-light.svg" width="411" align="top" alt="过拟合青年, Overfitting Youth: my Bilibili channel, about 29,000 followers. A curve that passes through every job since 2017, from bioinformatics algorithms to medical AI, LLMs and agents."></picture></a>
   <a href="https://canqiang.github.io/"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/intro-dark.svg">
     <img src="./assets/intro-light.svg" width="411" align="top" alt="Portfolio. From algorithms to agent runtimes. Core AI: #2 contributor, 900+ commits. Security: working note on agent attack surfaces. Kaggle: Notebooks Master (6 gold, 4 silver). Paper: co-first author, npj Genomic Medicine."></picture></a>

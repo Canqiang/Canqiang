@@ -17,13 +17,13 @@ const intro = {
 
 const channel = {
   href: 'https://space.bilibili.com/255230761',
-  name: '过拟合青年', gloss: 'Overfitting Youth', reach: '28K+ on Bilibili',
-  alt: '过拟合青年, Overfitting Youth: my Bilibili channel, over 28,000 followers. A curve that passes through every job since 2017, from bioinformatics to medical AI, LLMs and agents.',
+  name: '过拟合青年', gloss: 'Overfitting Youth', reach: '29K on Bilibili',
+  alt: '过拟合青年, Overfitting Youth: my Bilibili channel, about 29,000 followers. A curve that passes through every job since 2017, from bioinformatics algorithms to medical AI, LLMs and agents.',
 };
 
 // The fields on canqiang.github.io, with the number of jobs in each.
 const eras = [
-  {icon: 'dna', year: '2017', name: 'Bioinfo', jobs: 1},
+  {icon: 'dna', year: '2017', name: 'Bioinfo Algo', jobs: 1},
   {icon: 'monitor', year: '2018', name: 'Medical AI', jobs: 3},
   {icon: 'chat', year: '2023', name: 'LLMs', jobs: 2},
   {icon: 'chip', year: '2025', name: 'Agents', jobs: 1},
